@@ -1,0 +1,18 @@
+# Generated from the guide. Edit the guide and rebuild; do not edit these files.
+title: "Begleri Beginner's Guide"
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+baseurl: "/begleri-guide"
+url: "https://beglerislinger.github.io"
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+search_enabled: true
+heading_anchors: true
+color_scheme: dark
+back_to_top: true
+back_to_top_text: "Back to top"
+# Do not link to any repository or author from the theme chrome.
