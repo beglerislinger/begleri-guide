@@ -50,7 +50,7 @@ Level 3 holds the concepts that link tricks together and lead on to the advanced
 
 **Tutorials:** [Whirl Basics](https://youtu.be/_9jiAC6XNrs) (Mapo) *(broader video)*; [Whirls & anti-springs](https://youtu.be/c6lHFkPn70M) (Musclebones) *(broader video)*
 
-**Demos:** [Whirl](https://youtu.be/TRSV86WPAwU); [Fakie Whirl Up](https://youtu.be/-z8HY4LUGns)
+**Demos:** [Whirl](https://youtu.be/TRSV86WPAwU); [Fakie Whirl Up](https://youtu.be/-z8HY4LUGns); [Begleri Trick #24 (Whirlwinds)](https://youtu.be/UkLXqC2ih2c)
 
 **What it is:** A flowing move across the hand from low grip to high grip, made of half cabs joined by a weave.
 
