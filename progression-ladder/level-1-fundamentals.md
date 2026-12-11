@@ -93,7 +93,7 @@ Level 1 holds the fundamentals. They are easy to skip and you will use them more
 
 **Tutorials:** [Around the world & variations](https://youtu.be/QImAZOw7Byk) (Musclebones); [Around The World](https://youtu.be/Mx9EN76kwrQ) (Thumb Chucks)
 
-**Demos:** [Begleri Trick #24 (Whirlwinds)](https://youtu.be/UkLXqC2ih2c)
+**Demos:** none
 
 **What it is:** Two grip transfers that repeat in a loop. It is the classic first combo.
 
